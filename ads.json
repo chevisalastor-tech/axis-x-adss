@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T16:25:06.493Z",
+  "updatedAt": "2026-12-29T16:46:13.274Z",
   "ads": [
     {
-      "id": "c5121ea3-451f-43e0-a516-9f9a2525c56c",
+      "id": "6dfef9dc-a789-4573-af8e-89130a4c0ea3",
       "badge": "AXIS-X",
-      "title": "KTS FOOD new years event",
-      "body": "lmao, đừng click. chẳng có gì xem đâu",
+      "title": "KTS FOOD new year event 2027",
+      "body": "lmao, ko có gì đâu",
       "ctaLabel": "Xem ngay",
       "ctaUrl": "https://web.facebook.com/KtsFoodStore/photos",
-      "mediaUrl": "file:///C:/Users/Laptop/AppData/Roaming/AXIS-X/axisx-data/ads-media/ad-1798561503047-7785e8db.gif",
+      "mediaUrl": "file:///C:/Users/Laptop/AppData/Roaming/AXIS-X/axisx-data/ads-media/ad-1798562748213-bf4045e1.gif",
       "mediaType": "image",
-      "durationSec": 10,
+      "durationSec": 0,
       "active": true,
-      "createdAt": 1798561505187
+      "createdAt": 1798562771532
     }
   ]
 }
