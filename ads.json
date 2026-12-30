@@ -1,5 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T05:06:54.943Z",
-  "ads": []
+  "updatedAt": "2026-12-30T05:09:05.821Z",
+  "ads": [
+    {
+      "id": "03d99ba5-609a-45d4-b90e-494178dbc922",
+      "badge": "AXIS-X",
+      "title": "KTS food new year event",
+      "body": "lao",
+      "ctaLabel": "Xem ngay",
+      "ctaUrl": "https://facebook.com/",
+      "mediaUrl": "https://raw.githubusercontent.com/chevisalastor-tech/axis-x-adss/main/media/ad-1798607250831-db569bfb.gif",
+      "mediaType": "image",
+      "durationSec": 0,
+      "active": true,
+      "createdAt": 1798607260896
+    }
+  ]
 }
