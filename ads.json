@@ -1,19 +1,5 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T17:26:47.834Z",
-  "ads": [
-    {
-      "id": "68afab1f-caf2-4dea-8433-6ea130d6bc09",
-      "badge": "AXIS-X",
-      "title": "KTS Food",
-      "body": "lmao",
-      "ctaLabel": "Xem ngay",
-      "ctaUrl": "https://facebook.com/",
-      "mediaUrl": "file:///C:/Users/Laptop/AppData/Roaming/AXIS-X/axisx-data/ads-media/ad-1798565204692-84c240a0.mp4",
-      "mediaType": "video",
-      "durationSec": 10,
-      "active": true,
-      "createdAt": 1798565206099
-    }
-  ]
+  "updatedAt": "2026-12-30T05:06:54.943Z",
+  "ads": []
 }
