@@ -1,19 +1,5 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T09:23:00.259Z",
-  "ads": [
-    {
-      "id": "abbeca73-066e-442a-bbc7-af0a691201af",
-      "badge": "AXIS-X",
-      "title": "Ultrix",
-      "body": "lmao",
-      "ctaLabel": "Xem ngay",
-      "ctaUrl": "https://facebook.com/",
-      "mediaUrl": "https://raw.githubusercontent.com/chevisalastor-tech/axis-x-adss/main/media/ad-1798607424254-87212d47.gif",
-      "mediaType": "image",
-      "durationSec": 0,
-      "active": true,
-      "createdAt": 1798607432847
-    }
-  ]
+  "updatedAt": "2026-12-31T06:39:15.585Z",
+  "ads": []
 }
