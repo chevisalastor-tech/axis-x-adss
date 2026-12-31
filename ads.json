@@ -1,5 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T06:40:17.492Z",
-  "ads": []
+  "updatedAt": "2026-12-31T06:41:59.501Z",
+  "ads": [
+    {
+      "id": "8947ab16-005e-4660-9f2f-2e7bc03d0ce1",
+      "badge": "AXIS-X",
+      "title": "KTS Food",
+      "body": "lmao",
+      "ctaLabel": "Xem ngay",
+      "ctaUrl": "https://facebook.com/",
+      "mediaUrl": "https://raw.githubusercontent.com/chevisalastor-tech/axis-x-adss/main/media/ad-1798699312454-b17564be.gif",
+      "mediaType": "image",
+      "durationSec": 10,
+      "active": true,
+      "createdAt": 1798699315648
+    }
+  ]
 }
