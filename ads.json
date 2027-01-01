@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T06:41:59.501Z",
+  "updatedAt": "2027-01-01T05:59:11.104Z",
   "ads": [
     {
       "id": "8947ab16-005e-4660-9f2f-2e7bc03d0ce1",
@@ -11,8 +11,9 @@
       "ctaUrl": "https://facebook.com/",
       "mediaUrl": "https://raw.githubusercontent.com/chevisalastor-tech/axis-x-adss/main/media/ad-1798699312454-b17564be.gif",
       "mediaType": "image",
-      "durationSec": 10,
+      "durationSec": 0,
       "active": true,
+      "rev": 2,
       "createdAt": 1798699315648
     }
   ]
