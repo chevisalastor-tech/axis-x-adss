@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T09:13:52.957Z",
+  "updatedAt": "2027-01-01T09:14:05.457Z",
   "statsUrl": "https://xis-x-worker.chevisalastor.workers.dev/",
   "ads": [
     {
@@ -12,9 +12,9 @@
       "ctaUrl": "https://facebook.com/",
       "mediaUrl": "https://raw.githubusercontent.com/chevisalastor-tech/axis-x-adss/main/media/ad-1798794826644-7495a585.png",
       "mediaType": "image",
-      "durationSec": 10,
+      "durationSec": 0,
       "active": true,
-      "rev": 1,
+      "rev": 2,
       "createdAt": 1798794828211
     }
   ]
