@@ -1,6 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T08:59:47.710Z",
+  "updatedAt": "2027-01-01T09:13:52.957Z",
   "statsUrl": "https://xis-x-worker.chevisalastor.workers.dev/",
-  "ads": []
+  "ads": [
+    {
+      "id": "fbafcb5c-d3cf-4722-9c79-abd98fcf59c3",
+      "badge": "AXIS-X",
+      "title": "KTS FOOD",
+      "body": "lmao",
+      "ctaLabel": "Xem ngay",
+      "ctaUrl": "https://facebook.com/",
+      "mediaUrl": "https://raw.githubusercontent.com/chevisalastor-tech/axis-x-adss/main/media/ad-1798794826644-7495a585.png",
+      "mediaType": "image",
+      "durationSec": 10,
+      "active": true,
+      "rev": 1,
+      "createdAt": 1798794828211
+    }
+  ]
 }
