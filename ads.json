@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T08:41:15.390Z",
+  "updatedAt": "2027-01-01T08:41:23.320Z",
   "statsUrl": "https://xis-x-worker.chevisalastor.workers.dev/",
   "ads": [
     {
@@ -14,7 +14,7 @@
       "mediaType": "image",
       "durationSec": 0,
       "active": true,
-      "rev": 1,
+      "rev": 2,
       "createdAt": 1798792776605
     }
   ]
