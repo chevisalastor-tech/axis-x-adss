@@ -1,6 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T06:26:36.459Z",
+  "updatedAt": "2027-01-01T07:53:17.798Z",
   "statsUrl": "https://xis-x-worker.chevisalastor.workers.dev/",
-  "ads": []
+  "ads": [
+    {
+      "id": "b231a66e-cd67-4f29-8535-0fc92d24fd99",
+      "badge": "AXIS-X",
+      "title": "KTS FOOD new years 2027",
+      "body": "Lmao, đừng xem",
+      "ctaLabel": "Xem ngay",
+      "ctaUrl": "https://web.facebook.com/KtsFoodStore",
+      "mediaUrl": "https://raw.githubusercontent.com/chevisalastor-tech/axis-x-adss/main/media/ad-1798789983966-5d60fef3.gif",
+      "mediaType": "image",
+      "durationSec": 0,
+      "active": true,
+      "rev": 1,
+      "createdAt": 1798789994068
+    }
+  ]
 }
